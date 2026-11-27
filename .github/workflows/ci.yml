@@ -24,9 +24,9 @@ defaults:
 
 env:
   AWS_REGION: us-east-1
-  AWS_ACCOUNT_ID: "532727285947"
+  AWS_ACCOUNT_ID: "785673063239"
   AWS_PAGER: ""
-  ECR_REGISTRY: 532727285947.dkr.ecr.us-east-1.amazonaws.com
+  ECR_REGISTRY: 785673063239.dkr.ecr.us-east-1.amazonaws.com
   ECR_REPOSITORY_PREFIX: online-boutique
   IMAGE_TAG: ${{ github.sha }}
   # Publica en ECR en cualquier push del repo propio (main/master y ramas feature/**);
